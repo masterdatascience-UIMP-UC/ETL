@@ -1,2 +1,3 @@
 # ETL
-Integración de datos
+
+Ejercicios para el tema ETL de la asignatura.
